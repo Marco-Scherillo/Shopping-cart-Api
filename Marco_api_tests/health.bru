@@ -1,0 +1,25 @@
+meta {
+  name: health
+  type: http
+  seq: 2
+}
+
+post {
+  url: http://127.0.0.1:8000/cart
+  body: json
+  auth: none
+}
+
+headers {
+  api-key: this-is-the-api-key
+}
+
+body:json {
+      {
+        "item-name": "banana",
+        "quantity": 4,
+        "price": 1.09
+      }
+  
+  
+}

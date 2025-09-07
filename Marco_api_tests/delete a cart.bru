@@ -1,0 +1,21 @@
+meta {
+  name: delete a cart
+  type: http
+  seq: 5
+}
+
+delete {
+  url: http://127.0.0.1:8000/cart
+  body: json
+  auth: none
+}
+
+headers {
+  api-key: this-is-the-api-key
+}
+
+body:json {
+  {
+    "cart-id":12
+  }
+}

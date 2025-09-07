@@ -1,0 +1,19 @@
+meta {
+  name: get
+  type: http
+  seq: 3
+}
+
+get {
+  url: http://127.0.0.1:8000/cart?cart-id=12
+  body: none
+  auth: none
+}
+
+params:query {
+  cart-id: 12
+}
+
+headers {
+  api-key: this-is-the-api-key
+}
